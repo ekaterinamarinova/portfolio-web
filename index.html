@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:color="http://www.w3.org/1999/xhtml" xmlns:position="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8">
+    <title>Kate's Universe</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg"></canvas>
+
+    <main>
+
+        <header>
+            <h1>Ekaterina Marinova</h1>
+            <p>🚀 Welcome to my universe!</p>
+        </header>
+
+        <section>
+            <h2>📜 About Me</h2>
+            <p>
+                <b>Hello, my name is Ekaterina! 👋 </b> <br> <br>
+                I'm a software developer who is passionate about exploring the vast world of programming in all of its varieties. <br>
+                I like learning about IoT and low level stuff, the complexities of different architectures, and I also enjoy the fact that making objects move on
+                a screen requires knowledge of mathematical functions.
+                <br>
+            </p>
+
+        </section>
+
+        <section class="light">
+            <h2>👩🏽‍🚀 Projects</h2>
+
+            <h3> <a href="https://github.com/ekaterinamarinova/zignition">Virtual CAN Bus - Bachelor's Thesis </a> </h3>
+            <p>
+                This project is a virtual CAN bus written in the Zig programming language. Its goals are to make it easier
+                for an enthusiast to set up locally a CAN network within which they can perform desired tests and connections between CAN nodes (sensors, ECUs, etc.).
+                It is written in Zig because the language is both low level - allowing more control over memory management, and it is also quite easy to learn.
+                The architecture is a simple TCP server that accepts each connection from a CAN node in a new thread and broadcasts frames to all nodes in the given network.
+            </p>
+
+            <h3>This website</h3>
+
+            <p>
+                I decided to make this portfolio using Three.JS because I wanted to play around with 3D objects and also test
+                if I remember anything from linear algebra and 'Maths for Computer Graphics' classes in uni (spoiler alert - I didn't).
+            </p>
+
+            <h2>🏆 Certificates </h2>
+
+            <p>
+                Oracle Certified Associate for Java 8
+            </p>
+
+        </section>
+
+        <blockquote>
+            <p>"Simplicity is the ultimate sophistication."</p>
+            <br>
+            <br>
+            <p> - Leonardo da Vinci</p>
+        </blockquote>
+
+        <section class="left">
+            <h2>📚 Education</h2>
+
+            <h3>Plovdiv University "Paisii Hilendarski"</h3>
+            <h4>Bachelor's degree in Information Technologies</h4>
+
+            <br>
+
+            <h3>Vocational School for Electrical Engineering and Electronics</h3>
+            <h4>High School Diploma</h4>
+        </section>
+
+        <section class="left">
+            <h2>👷‍♀️ Work History</h2>
+
+            <h3> Bosch Digital [ 2023 - current ] </h3>
+            <p>
+                <b>Tech Stack</b>
+                <br>
+                OSGi, Java 17, Maven, Eclipse RAP,  Docker,  Kubernetes, Amazon AWS, MySQL, PostgreSQL, RabbitMQ
+
+                <b><br><br> Responsibilities <br></b>
+                Development & maintenance of an IoT application responsible for managing the lifecycle and FOTA updates of more than two million devices; <br>
+                Ensure customer satisfaction and take on-call responsibilities; <br>
+                Take part in rolling out releases and deployments; <br>
+                Visual updates to the web part of the application; <br>
+                Fix memory leaks, improve performance. <br>
+            </p>
+            <h3>SpaceCube [ 2020 - 2023 ]</h3>
+            <p>
+                <b>Tech Stack <br></b>
+                OSGi, Java 8, Maven, Docker, Apache Karaf
+                <b><br><br> Responsibilities <br></b>
+
+            </p>
+
+            <h3>ScaleFocus [ 2018 - 2020 ]</h3>
+            <p>
+                <b>Tech Stack <br></b>
+                Spring Boot, JPA, Hibernate, MySQL, MongoDB, RabbitMQ, Apache Kafka, Google Cloud
+                <b><br><br> Responsibilities <br></b>
+            </p>
+
+        </section>
+
+        <blockquote>
+            <p>Thanks for visiting, wanna reach out?</p>
+
+            <section class="social-links">
+                <a href="https://github.com/ekaterinamarinova" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/ekaterina-m-6037a013a" target="_blank" rel="noopener noreferrer" class="social-btn">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </section>
+        </blockquote>
+
+        <!-- Add loading screen -->
+        <div id="loading-screen">
+            <div class="spinner"></div>
+            <p>Initializing the universe...</p>
+        </div>
+
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+    <div id="three-container"></div>
+</body>
+</html>
